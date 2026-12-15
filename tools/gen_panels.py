@@ -32,7 +32,7 @@ def pilot():
         s += f"""
   <text x="22" y="{y}" class="mono dim" font-size="11">{k}</text>
   <line x1="96" y1="{y-4}" x2="104" y2="{y-4}" stroke="{DAM}"/>
-  <text x="112" y="{y}" class="{'jp' if '正常' in v else 'mono'}" font-size="13" fill="{col}" font-weight="700" opacity="0">{v}
+  <text x="112" y="{y}" class="{'jp' if '正常' in v else 'mono'}" font-size="13" fill="{col}" font-weight="700">{v}
     <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;{t0/10:.3f};{(t0+.08)/10:.3f};{(t0+.14)/10:.3f};{(t0+.2)/10:.3f};1" dur="10s" repeatCount="indefinite"/></text>"""
     # status bars (no fake percentages: just live activity bars)
     s += f'\n  <text x="22" y="268" class="mono dim" font-size="9">NEURAL LINK</text>'

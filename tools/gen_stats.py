@@ -43,8 +43,8 @@ def stats_svg(u, repos, langs, cal):
         x = 22 + i * 102
         s += f"""
   <path d="M{x} 70 L{x+86} 70 L{x+94} 78 L{x+94} 150 L{x} 150 Z" fill="{AMB}" fill-opacity=".05" stroke="{DAM}"/>
-  <text x="{x+47}" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)" opacity="0">{v}
-    <animate attributeName="opacity" values="0;1;.3;1" keyTimes="0;.4;.7;1" dur=".6s" begin="{.2+i*.25:.2f}s" fill="freeze"/></text>
+  <text x="{x+47}" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)">{v}
+    <animate attributeName="opacity" values="0;0;1;.3;1" keyTimes="0;{(.2+i*.25)/(.8+i*.25):.3f};{(.44+i*.25)/(.8+i*.25):.3f};{(.62+i*.25)/(.8+i*.25):.3f};1" dur="{.8+i*.25:.2f}s" fill="freeze"/></text>
   <text x="{x+47}" y="142" class="mono dim" font-size="9" text-anchor="middle">{k}</text>"""
     # language bars
     total = sum(langs.values()) or 1
@@ -55,8 +55,8 @@ def stats_svg(u, repos, langs, cal):
         s += f"""
   <text x="560" y="{y+9}" class="mono amb" font-size="10">{esc(name[:16])}</text>
   <rect x="672" y="{y}" width="300" height="11" fill="none" stroke="{DAM}"/>
-  <rect x="673" y="{y+1}" width="0" height="9" fill="{GRN if i == 0 else AMB}" fill-opacity="{1 - i*.15:.2f}">
-    <animate attributeName="width" from="0" to="{w-2:.1f}" dur="1.2s" begin="{.4+i*.2:.1f}s" fill="freeze"/></rect>
+  <rect x="673" y="{y+1}" width="{w-2:.1f}" height="9" fill="{GRN if i == 0 else AMB}" fill-opacity="{1 - i*.15:.2f}">
+    <animate attributeName="width" values="0;0;{w-2:.1f}" keyTimes="0;{(.4+i*.2)/(1.6+i*.2):.3f};1" dur="{1.6+i*.2:.1f}s" fill="freeze"/></rect>
   <text x="972" y="{y-2}" class="mono dim" font-size="8" text-anchor="end">{pct:.1f}%</text>"""
     if not top:
         s += f'\n  <text x="560" y="100" class="mono dim" font-size="10">NO DATA</text>'
