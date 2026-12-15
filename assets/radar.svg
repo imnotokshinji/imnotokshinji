@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="300" viewBox="0 0 490 300" role="img" aria-label="Angel detection radar">
+  <defs>
+    <pattern id="hex" width="34.64" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#FF9A1F" stroke-width="1">
+        <path d="M17.32 0 L34.64 10 L34.64 30 L17.32 40 L0 30 L0 10 Z"/>
+        <path d="M0 40 L17.32 50 L17.32 70 L0 80 L-17.32 70 L-17.32 50 Z"/>
+        <path d="M34.64 40 L51.96 50 L51.96 70 L34.64 80 L17.32 70 L17.32 50 Z"/>
+      </g>
+    </pattern>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".4"/></pattern>
+    <pattern id="hazard" width="24" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="12" height="10" fill="#FF9A1F"/></pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A1F" stop-opacity="0"/><stop offset=".85" stop-color="#FF9A1F" stop-opacity=".06"/><stop offset="1" stop-color="#FFD9A0" stop-opacity=".14"/></linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3DFF5A" stop-opacity="0"/><stop offset="1" stop-color="#3DFF5A" stop-opacity=".55"/></linearGradient>
+  </defs>
+    <style>
+      .mono{font-family:'Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace}
+      .jp{font-family:'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif;font-weight:700}
+      .serif{font-family:'Times New Roman',Times,'Liberation Serif',serif;font-weight:700}
+      .amb{fill:#FF9A1F} .dim{fill:#6B3A0A} .grn{fill:#3DFF5A} .red{fill:#FF2A1A} .wht{fill:#F4EEE4}
+    </style>
+  <rect width="490" height="300" fill="#000"/>
+  <rect width="490" height="300" fill="url(#hex)" opacity=".07"/>
+  <rect x="16" y="14" width="48" height="24" fill="#FF9A1F"/>
+  <text x="24" y="32" class="jp" font-size="15" fill="#000">探知</text>
+  <text x="74" y="31" class="mono amb" font-size="14" font-weight="700" letter-spacing="1">TARGET SCAN</text>
+  <text x="472" y="31" class="mono dim" font-size="10" text-anchor="end">PATTERN:BLUE</text>
+  <line x1="16" y1="46" x2="474" y2="46" stroke="#6B3A0A"/>
+  <g transform="translate(120,172)">
+    <circle r="25" fill="none" stroke="#6B3A0A" stroke-width="1"/><circle r="50" fill="none" stroke="#6B3A0A" stroke-width="1"/><circle r="75" fill="none" stroke="#6B3A0A" stroke-width="1"/><circle r="100" fill="none" stroke="#6B3A0A" stroke-width="1"/>
+    <line x1="-100" y1="0" x2="100" y2="0" stroke="#6B3A0A"/><line x1="0" y1="-100" x2="0" y2="100" stroke="#6B3A0A"/>
+    <g><path d="M0 0 L100 0 A100 100 0 0 0 76.6 -64.3 Z" fill="url(#beam)"/>
+       <line x1="0" y1="0" x2="100" y2="0" stroke="#3DFF5A" stroke-width="1.5" filter="url(#glow)"/>
+       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></g>
+    <g transform="translate(46.0,-38.6)" opacity="0">
+      <polygon points="0,-6 5,-3 5,3 0,6 -5,3 -5,-3" fill="#FF2A1A" filter="url(#glow)"/>
+      <text x="9" y="4" class="mono red" font-size="9">01</text>
+      <animate attributeName="opacity" values="1;.2;0" dur="4s" begin="3.56s" repeatCount="indefinite"/></g>
+    <g transform="translate(-33.8,72.5)" opacity="0">
+      <polygon points="0,-6 5,-3 5,3 0,6 -5,3 -5,-3" fill="#FF2A1A" filter="url(#glow)"/>
+      <text x="9" y="4" class="mono red" font-size="9">02</text>
+      <animate attributeName="opacity" values="1;.2;0" dur="4s" begin="1.28s" repeatCount="indefinite"/></g>
+    <g transform="translate(-37.6,-13.7)" opacity="0">
+      <polygon points="0,-6 5,-3 5,3 0,6 -5,3 -5,-3" fill="#FF2A1A" filter="url(#glow)"/>
+      <text x="9" y="4" class="mono red" font-size="9">03</text>
+      <animate attributeName="opacity" values="1;.2;0" dur="4s" begin="2.22s" repeatCount="indefinite"/></g>
+    <g transform="translate(35.0,-60.6)" opacity="0">
+      <polygon points="0,-6 5,-3 5,3 0,6 -5,3 -5,-3" fill="#FF2A1A" filter="url(#glow)"/>
+      <text x="9" y="4" class="mono red" font-size="9">04</text>
+      <animate attributeName="opacity" values="1;.2;0" dur="4s" begin="3.33s" repeatCount="indefinite"/></g>
+  </g>
+  <rect x="246" y="69" width="226" height="30" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="254" y="89" class="mono red" font-size="11" font-weight="700">01</text>
+  <text x="276" y="89" class="mono amb" font-size="11" font-weight="700">PENTEST</text>
+  <text x="464" y="91" class="jp grn" font-size="14" text-anchor="end" filter="url(#glow)">承認</text>
+  <rect x="246" y="109" width="226" height="30" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="254" y="129" class="mono red" font-size="11" font-weight="700">02</text>
+  <text x="276" y="129" class="mono amb" font-size="11" font-weight="700">BUG HUNTING</text>
+  <text x="464" y="131" class="jp grn" font-size="14" text-anchor="end" filter="url(#glow)">承認</text>
+  <rect x="246" y="149" width="226" height="30" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="254" y="169" class="mono red" font-size="11" font-weight="700">03</text>
+  <text x="276" y="169" class="mono amb" font-size="11" font-weight="700">PYTHON AUTOMATION</text>
+  <text x="464" y="171" class="jp grn" font-size="14" text-anchor="end" filter="url(#glow)">承認</text>
+  <rect x="246" y="189" width="226" height="30" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="254" y="209" class="mono red" font-size="11" font-weight="700">04</text>
+  <text x="276" y="209" class="mono amb" font-size="11" font-weight="700">RESPONSIBLE DISCLOSURE</text>
+  <text x="464" y="211" class="jp grn" font-size="14" text-anchor="end" filter="url(#glow)">承認</text>
+  <text x="246" y="262" class="mono dim" font-size="9">BLOOD TYPE: BLUE // TARGETS ACQUIRED: 04</text>
+  <text x="246" y="276" class="mono amb" font-size="9">FOUND A VULN? REPORT IT RESPONSIBLY.</text>
+  <rect x="0" y="-60" width="490" height="60" fill="url(#sweep)"><animate attributeName="y" values="-60;300" dur="6s" repeatCount="indefinite"/></rect>
+  <rect width="490" height="300" fill="url(#scan)"/>
+  <rect width="490" height="300" fill="url(#vig)"/>
+  <path d="M1 14 L14 1 L489 1 L489 286 L476 299 L1 299 Z" fill="none" stroke="#6B3A0A" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Sync ratio — GitHub stats">
+  <defs>
+    <pattern id="hex" width="34.64" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#FF9A1F" stroke-width="1">
+        <path d="M17.32 0 L34.64 10 L34.64 30 L17.32 40 L0 30 L0 10 Z"/>
+        <path d="M0 40 L17.32 50 L17.32 70 L0 80 L-17.32 70 L-17.32 50 Z"/>
+        <path d="M34.64 40 L51.96 50 L51.96 70 L34.64 80 L17.32 70 L17.32 50 Z"/>
+      </g>
+    </pattern>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".4"/></pattern>
+    <pattern id="hazard" width="24" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="12" height="10" fill="#FF9A1F"/></pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A1F" stop-opacity="0"/><stop offset=".85" stop-color="#FF9A1F" stop-opacity=".06"/><stop offset="1" stop-color="#FFD9A0" stop-opacity=".14"/></linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    
+  </defs>
+    <style>
+      .mono{font-family:'Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace}
+      .jp{font-family:'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif;font-weight:700}
+      .serif{font-family:'Times New Roman',Times,'Liberation Serif',serif;font-weight:700}
+      .amb{fill:#FF9A1F} .dim{fill:#6B3A0A} .grn{fill:#3DFF5A} .red{fill:#FF2A1A} .wht{fill:#F4EEE4}
+    </style>
+  <rect width="1000" height="250" fill="#000"/>
+  <rect width="1000" height="250" fill="url(#hex)" opacity=".07"/>
+  <rect x="16" y="14" width="64" height="24" fill="#FF9A1F"/>
+  <text x="24" y="32" class="jp" font-size="15" fill="#000">同期率</text>
+  <text x="90" y="31" class="mono amb" font-size="14" font-weight="700" letter-spacing="1">SYNC RATIO // ACTIVITY</text>
+  <text x="982" y="31" class="mono dim" font-size="10" text-anchor="end">SOURCE:MAGI</text>
+  <line x1="16" y1="46" x2="984" y2="46" stroke="#6B3A0A"/>
+  <path d="M22 70 L108 70 L116 78 L116 150 L22 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="69" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)" opacity="0">3
+    <animate attributeName="opacity" values="0;1;.3;1" keyTimes="0;.4;.7;1" dur=".6s" begin="0.20s" fill="freeze"/></text>
+  <text x="69" y="142" class="mono dim" font-size="9" text-anchor="middle">REPOSITORIES</text>
+  <path d="M124 70 L210 70 L218 78 L218 150 L124 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="171" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)" opacity="0">0
+    <animate attributeName="opacity" values="0;1;.3;1" keyTimes="0;.4;.7;1" dur=".6s" begin="0.45s" fill="freeze"/></text>
+  <text x="171" y="142" class="mono dim" font-size="9" text-anchor="middle">STARS</text>
+  <path d="M226 70 L312 70 L320 78 L320 150 L226 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="273" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)" opacity="0">0
+    <animate attributeName="opacity" values="0;1;.3;1" keyTimes="0;.4;.7;1" dur=".6s" begin="0.70s" fill="freeze"/></text>
+  <text x="273" y="142" class="mono dim" font-size="9" text-anchor="middle">FOLLOWERS</text>
+  <path d="M328 70 L414 70 L422 78 L422 150 L328 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="375" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)" opacity="0">13
+    <animate attributeName="opacity" values="0;1;.3;1" keyTimes="0;.4;.7;1" dur=".6s" begin="0.95s" fill="freeze"/></text>
+  <text x="375" y="142" class="mono dim" font-size="9" text-anchor="middle">CONTRIB. 1Y</text>
+  <path d="M430 70 L516 70 L524 78 L524 150 L430 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
+  <text x="477" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)" opacity="0">1124
+    <animate attributeName="opacity" values="0;1;.3;1" keyTimes="0;.4;.7;1" dur=".6s" begin="1.20s" fill="freeze"/></text>
+  <text x="477" y="142" class="mono dim" font-size="9" text-anchor="middle">DAYS ACTIVE</text>
+  <text x="560" y="72" class="mono amb" font-size="11" font-weight="700">LANGUAGES // 言語</text>
+  <text x="560" y="101" class="mono amb" font-size="10">Jupyter Notebook</text>
+  <rect x="672" y="92" width="300" height="11" fill="none" stroke="#6B3A0A"/>
+  <rect x="673" y="93" width="0" height="9" fill="#3DFF5A" fill-opacity="1.00">
+    <animate attributeName="width" from="0" to="218.5" dur="1.2s" begin="0.4s" fill="freeze"/></rect>
+  <text x="972" y="90" class="mono dim" font-size="8" text-anchor="end">73.5%</text>
+  <text x="560" y="125" class="mono amb" font-size="10">Python</text>
+  <rect x="672" y="116" width="300" height="11" fill="none" stroke="#6B3A0A"/>
+  <rect x="673" y="117" width="0" height="9" fill="#FF9A1F" fill-opacity="0.85">
+    <animate attributeName="width" from="0" to="76.5" dur="1.2s" begin="0.6s" fill="freeze"/></rect>
+  <text x="972" y="114" class="mono dim" font-size="8" text-anchor="end">26.2%</text>
+  <text x="560" y="149" class="mono amb" font-size="10">YARA</text>
+  <rect x="672" y="140" width="300" height="11" fill="none" stroke="#6B3A0A"/>
+  <rect x="673" y="141" width="0" height="9" fill="#FF9A1F" fill-opacity="0.70">
+    <animate attributeName="width" from="0" to="0.0" dur="1.2s" begin="0.8s" fill="freeze"/></rect>
+  <text x="972" y="138" class="mono dim" font-size="8" text-anchor="end">0.3%</text>
+  <line x1="22" y1="172" x2="530" y2="172" stroke="#6B3A0A"/>
+  <text x="22" y="192" class="mono dim" font-size="10">LAST SYNC</text><text x="100" y="192" class="mono amb" font-size="10">2026-12-15 03:53 UTC</text>
+  <text x="22" y="210" class="mono dim" font-size="10">PILOT SINCE</text><text x="100" y="210" class="mono amb" font-size="10">2023-11-16</text>
+  <text x="22" y="228" class="jp grn" font-size="11">正常</text><text x="52" y="228" class="mono grn" font-size="10">HARMONICS NORMAL</text>
+  <rect x="0" y="-60" width="1000" height="60" fill="url(#sweep)"><animate attributeName="y" values="-60;250" dur="5s" repeatCount="indefinite"/></rect>
+  <rect width="1000" height="250" fill="url(#scan)"/>
+  <rect width="1000" height="250" fill="url(#vig)"/>
+  <path d="M1 14 L14 1 L999 1 L999 236 L986 249 L1 249 Z" fill="none" stroke="#6B3A0A" stroke-width="1.5"/>
+</svg>

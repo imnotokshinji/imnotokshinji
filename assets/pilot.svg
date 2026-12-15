@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="300" viewBox="0 0 490 300" role="img" aria-label="Pilot data">
+  <defs>
+    <pattern id="hex" width="34.64" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#FF9A1F" stroke-width="1">
+        <path d="M17.32 0 L34.64 10 L34.64 30 L17.32 40 L0 30 L0 10 Z"/>
+        <path d="M0 40 L17.32 50 L17.32 70 L0 80 L-17.32 70 L-17.32 50 Z"/>
+        <path d="M34.64 40 L51.96 50 L51.96 70 L34.64 80 L17.32 70 L17.32 50 Z"/>
+      </g>
+    </pattern>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".4"/></pattern>
+    <pattern id="hazard" width="24" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="12" height="10" fill="#FF9A1F"/></pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A1F" stop-opacity="0"/><stop offset=".85" stop-color="#FF9A1F" stop-opacity=".06"/><stop offset="1" stop-color="#FFD9A0" stop-opacity=".14"/></linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    
+  </defs>
+    <style>
+      .mono{font-family:'Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace}
+      .jp{font-family:'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif;font-weight:700}
+      .serif{font-family:'Times New Roman',Times,'Liberation Serif',serif;font-weight:700}
+      .amb{fill:#FF9A1F} .dim{fill:#6B3A0A} .grn{fill:#3DFF5A} .red{fill:#FF2A1A} .wht{fill:#F4EEE4}
+    </style>
+  <rect width="490" height="300" fill="#000"/>
+  <rect width="490" height="300" fill="url(#hex)" opacity=".07"/>
+  <rect x="16" y="14" width="64" height="24" fill="#FF9A1F"/>
+  <text x="24" y="32" class="jp" font-size="15" fill="#000">操縦者</text>
+  <text x="90" y="31" class="mono amb" font-size="14" font-weight="700" letter-spacing="1">PILOT DATA</text>
+  <text x="472" y="31" class="mono dim" font-size="10" text-anchor="end">FILE:PILOT_01</text>
+  <line x1="16" y1="46" x2="474" y2="46" stroke="#6B3A0A"/>
+  <g transform="translate(400,140)">
+    <circle r="54" fill="none" stroke="#6B3A0A" stroke-width="1"/>
+    <circle r="54" fill="none" stroke="#FF9A1F" stroke-width="2" stroke-dasharray="40 300">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></circle>
+    <circle r="44" fill="none" stroke="#6B3A0A" stroke-dasharray="2 4"/>
+    <polygon points="0,-34 29,-17 29,17 0,34 -29,17 -29,-17" fill="#FF9A1F" fill-opacity=".08" stroke="#FF9A1F" stroke-width="1.5"/>
+    <text y="8" class="serif wht" font-size="26" text-anchor="middle">01</text>
+    <text y="76" class="mono dim" font-size="9" text-anchor="middle">IDENT. CONFIRMED</text>
+  </g>
+  <text x="22" y="78" class="mono dim" font-size="11">PILOT</text>
+  <line x1="96" y1="74" x2="104" y2="74" stroke="#6B3A0A"/>
+  <text x="112" y="78" class="mono" font-size="13" fill="#F4EEE4" font-weight="700" opacity="0">IMNOTOKSHINJI
+    <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;0.030;0.038;0.044;0.050;1" dur="10s" repeatCount="indefinite"/></text>
+  <text x="22" y="108" class="mono dim" font-size="11">CLASS</text>
+  <line x1="96" y1="104" x2="104" y2="104" stroke="#6B3A0A"/>
+  <text x="112" y="108" class="mono" font-size="13" fill="#FF9A1F" font-weight="700" opacity="0">CYBERSECURITY ENTHUSIAST
+    <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;0.065;0.073;0.079;0.085;1" dur="10s" repeatCount="indefinite"/></text>
+  <text x="22" y="138" class="mono dim" font-size="11">ROLE</text>
+  <line x1="96" y1="134" x2="104" y2="134" stroke="#6B3A0A"/>
+  <text x="112" y="138" class="mono" font-size="13" fill="#FF9A1F" font-weight="700" opacity="0">PENTESTER // BUG HUNTER
+    <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;0.100;0.108;0.114;0.120;1" dur="10s" repeatCount="indefinite"/></text>
+  <text x="22" y="168" class="mono dim" font-size="11">MAIN ARM</text>
+  <line x1="96" y1="164" x2="104" y2="164" stroke="#6B3A0A"/>
+  <text x="112" y="168" class="mono" font-size="13" fill="#3DFF5A" font-weight="700" opacity="0">PYTHON
+    <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;0.135;0.143;0.149;0.155;1" dur="10s" repeatCount="indefinite"/></text>
+  <text x="22" y="198" class="mono dim" font-size="11">UNIT</text>
+  <line x1="96" y1="194" x2="104" y2="194" stroke="#6B3A0A"/>
+  <text x="112" y="198" class="mono" font-size="13" fill="#FF9A1F" font-weight="700" opacity="0">TERMINAL-01 // WSL
+    <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;0.170;0.178;0.184;0.190;1" dur="10s" repeatCount="indefinite"/></text>
+  <text x="22" y="228" class="mono dim" font-size="11">STATUS</text>
+  <line x1="96" y1="224" x2="104" y2="224" stroke="#6B3A0A"/>
+  <text x="112" y="228" class="jp" font-size="13" fill="#3DFF5A" font-weight="700" opacity="0">正常  ALL SYSTEMS NOMINAL
+    <animate attributeName="opacity" values="0;0;1;.3;1;1" keyTimes="0;0.205;0.213;0.219;0.225;1" dur="10s" repeatCount="indefinite"/></text>
+  <text x="22" y="268" class="mono dim" font-size="9">NEURAL LINK</text>
+  <rect x="96" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="0.8s" begin="0.00s" repeatCount="indefinite"/></rect>
+  <rect x="107" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.5s" begin="0.07s" repeatCount="indefinite"/></rect>
+  <rect x="118" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.1s" begin="0.14s" repeatCount="indefinite"/></rect>
+  <rect x="129" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.8s" begin="0.21s" repeatCount="indefinite"/></rect>
+  <rect x="140" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.4s" begin="0.28s" repeatCount="indefinite"/></rect>
+  <rect x="151" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.0s" begin="0.35s" repeatCount="indefinite"/></rect>
+  <rect x="162" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.7s" begin="0.42s" repeatCount="indefinite"/></rect>
+  <rect x="173" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.3s" begin="0.49s" repeatCount="indefinite"/></rect>
+  <rect x="184" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="0.9s" begin="0.56s" repeatCount="indefinite"/></rect>
+  <rect x="195" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.6s" begin="0.63s" repeatCount="indefinite"/></rect>
+  <rect x="206" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.2s" begin="0.70s" repeatCount="indefinite"/></rect>
+  <rect x="217" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="0.8s" begin="0.77s" repeatCount="indefinite"/></rect>
+  <rect x="228" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.5s" begin="0.84s" repeatCount="indefinite"/></rect>
+  <rect x="239" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.1s" begin="0.91s" repeatCount="indefinite"/></rect>
+  <rect x="250" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.8s" begin="0.98s" repeatCount="indefinite"/></rect>
+  <rect x="261" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.4s" begin="1.05s" repeatCount="indefinite"/></rect>
+  <rect x="272" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.0s" begin="1.12s" repeatCount="indefinite"/></rect>
+  <rect x="283" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.7s" begin="1.19s" repeatCount="indefinite"/></rect>
+  <rect x="294" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.3s" begin="1.26s" repeatCount="indefinite"/></rect>
+  <rect x="305" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="0.9s" begin="1.33s" repeatCount="indefinite"/></rect>
+  <rect x="316" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.6s" begin="1.40s" repeatCount="indefinite"/></rect>
+  <rect x="327" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.2s" begin="1.47s" repeatCount="indefinite"/></rect>
+  <rect x="338" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="0.8s" begin="1.54s" repeatCount="indefinite"/></rect>
+  <rect x="349" y="258" width="8" height="12" fill="#3DFF5A"><animate attributeName="opacity" values=".15;1;.15" dur="1.5s" begin="1.61s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="-60" width="490" height="60" fill="url(#sweep)"><animate attributeName="y" values="-60;300" dur="5s" repeatCount="indefinite"/></rect>
+  <rect width="490" height="300" fill="url(#scan)"/>
+  <rect width="490" height="300" fill="url(#vig)"/>
+  <path d="M1 14 L14 1 L489 1 L489 286 L476 299 L1 299 Z" fill="none" stroke="#6B3A0A" stroke-width="1.5"/>
+</svg>

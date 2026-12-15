@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Armament">
+  <defs>
+    <pattern id="hex" width="34.64" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#FF9A1F" stroke-width="1">
+        <path d="M17.32 0 L34.64 10 L34.64 30 L17.32 40 L0 30 L0 10 Z"/>
+        <path d="M0 40 L17.32 50 L17.32 70 L0 80 L-17.32 70 L-17.32 50 Z"/>
+        <path d="M34.64 40 L51.96 50 L51.96 70 L34.64 80 L17.32 70 L17.32 50 Z"/>
+      </g>
+    </pattern>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".4"/></pattern>
+    <pattern id="hazard" width="24" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="12" height="10" fill="#FF9A1F"/></pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A1F" stop-opacity="0"/><stop offset=".85" stop-color="#FF9A1F" stop-opacity=".06"/><stop offset="1" stop-color="#FFD9A0" stop-opacity=".14"/></linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    
+  </defs>
+    <style>
+      .mono{font-family:'Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace}
+      .jp{font-family:'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif;font-weight:700}
+      .serif{font-family:'Times New Roman',Times,'Liberation Serif',serif;font-weight:700}
+      .amb{fill:#FF9A1F} .dim{fill:#6B3A0A} .grn{fill:#3DFF5A} .red{fill:#FF2A1A} .wht{fill:#F4EEE4}
+    </style>
+  <rect width="1000" height="190" fill="#000"/>
+  <rect width="1000" height="190" fill="url(#hex)" opacity=".07"/>
+  <rect x="16" y="14" width="48" height="24" fill="#FF9A1F"/>
+  <text x="24" y="32" class="jp" font-size="15" fill="#000">装備</text>
+  <text x="74" y="31" class="mono amb" font-size="14" font-weight="700" letter-spacing="1">ARMAMENT // STACK</text>
+  <text x="982" y="31" class="mono dim" font-size="10" text-anchor="end">LOADOUT:07</text>
+  <line x1="16" y1="46" x2="984" y2="46" stroke="#6B3A0A"/>
+  <polygon points="92.9,93.0 92.9,131.0 60.0,150.0 27.1,131.0 27.1,93.0 60.0,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="0.00s" repeatCount="indefinite"/></polygon>
+  <text x="60.0" y="121" class="serif wht" font-size="26" text-anchor="middle">PY</text>
+  <text x="60.0" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">PYTHON</text>
+  <text x="60.0" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-01</text>
+  <polygon points="239.6,93.0 239.6,131.0 206.7,150.0 173.8,131.0 173.8,93.0 206.7,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="0.45s" repeatCount="indefinite"/></polygon>
+  <text x="206.7" y="121" class="serif wht" font-size="26" text-anchor="middle">SH</text>
+  <text x="206.7" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">BASH</text>
+  <text x="206.7" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-02</text>
+  <polygon points="386.2,93.0 386.2,131.0 353.3,150.0 320.4,131.0 320.4,93.0 353.3,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="0.90s" repeatCount="indefinite"/></polygon>
+  <text x="353.3" y="121" class="serif wht" font-size="26" text-anchor="middle">PS</text>
+  <text x="353.3" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">POWERSHELL</text>
+  <text x="353.3" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-03</text>
+  <polygon points="532.9,93.0 532.9,131.0 500.0,150.0 467.1,131.0 467.1,93.0 500.0,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="1.35s" repeatCount="indefinite"/></polygon>
+  <text x="500.0" y="121" class="serif wht" font-size="26" text-anchor="middle">LX</text>
+  <text x="500.0" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">LINUX</text>
+  <text x="500.0" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-04</text>
+  <polygon points="679.6,93.0 679.6,131.0 646.7,150.0 613.8,131.0 613.8,93.0 646.7,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="1.80s" repeatCount="indefinite"/></polygon>
+  <text x="646.7" y="121" class="serif wht" font-size="26" text-anchor="middle">WS</text>
+  <text x="646.7" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">WSL</text>
+  <text x="646.7" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-05</text>
+  <polygon points="826.2,93.0 826.2,131.0 793.3,150.0 760.4,131.0 760.4,93.0 793.3,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="2.25s" repeatCount="indefinite"/></polygon>
+  <text x="793.3" y="121" class="serif wht" font-size="26" text-anchor="middle">WN</text>
+  <text x="793.3" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">WINDOWS</text>
+  <text x="793.3" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-06</text>
+  <polygon points="972.9,93.0 972.9,131.0 940.0,150.0 907.1,131.0 907.1,93.0 940.0,74.0" fill="#FF9A1F" fill-opacity=".06" stroke="#FF9A1F" stroke-width="1.8">
+    <animate attributeName="fill-opacity" values=".06;.35;.06;.06" keyTimes="0;.06;.2;1" dur="4.15s" begin="2.70s" repeatCount="indefinite"/></polygon>
+  <text x="940.0" y="121" class="serif wht" font-size="26" text-anchor="middle">GT</text>
+  <text x="940.0" y="170" class="mono amb" font-size="11" font-weight="700" text-anchor="middle">GIT</text>
+  <text x="940.0" y="68" class="mono dim" font-size="8" text-anchor="middle">ARM-07</text>
+  <rect x="0" y="-60" width="1000" height="60" fill="url(#sweep)"><animate attributeName="y" values="-60;190" dur="4s" repeatCount="indefinite"/></rect>
+  <rect width="1000" height="190" fill="url(#scan)"/>
+  <rect width="1000" height="190" fill="url(#vig)"/>
+  <path d="M1 14 L14 1 L999 1 L999 176 L986 189 L1 189 Z" fill="none" stroke="#6B3A0A" stroke-width="1.5"/>
+</svg>
