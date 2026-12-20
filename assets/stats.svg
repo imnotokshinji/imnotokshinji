@@ -40,24 +40,24 @@
     <animate attributeName="opacity" values="0;0;1;.3;1" keyTimes="0;0.538;0.723;0.862;1" dur="1.30s" fill="freeze"/></text>
   <text x="273" y="142" class="mono dim" font-size="9" text-anchor="middle">FOLLOWERS</text>
   <path d="M328 70 L414 70 L422 78 L422 150 L328 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
-  <text x="375" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)">33
+  <text x="375" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)">34
     <animate attributeName="opacity" values="0;0;1;.3;1" keyTimes="0;0.613;0.768;0.884;1" dur="1.55s" fill="freeze"/></text>
   <text x="375" y="142" class="mono dim" font-size="9" text-anchor="middle">CONTRIB. 1Y</text>
   <path d="M430 70 L516 70 L524 78 L524 150 L430 150 Z" fill="#FF9A1F" fill-opacity=".05" stroke="#6B3A0A"/>
-  <text x="477" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)">1128
+  <text x="477" y="122" class="serif wht" font-size="36" text-anchor="middle" filter="url(#glow)">1129
     <animate attributeName="opacity" values="0;0;1;.3;1" keyTimes="0;0.667;0.800;0.900;1" dur="1.80s" fill="freeze"/></text>
   <text x="477" y="142" class="mono dim" font-size="9" text-anchor="middle">DAYS ACTIVE</text>
   <text x="560" y="72" class="mono amb" font-size="11" font-weight="700">LANGUAGES // 言語</text>
   <text x="560" y="101" class="mono amb" font-size="10">Jupyter Notebook</text>
   <rect x="672" y="92" width="300" height="11" fill="none" stroke="#6B3A0A"/>
-  <rect x="673" y="93" width="176.2" height="9" fill="#3DFF5A" fill-opacity="1.00">
-    <animate attributeName="width" values="0;0;176.2" keyTimes="0;0.250;1" dur="1.6s" fill="freeze"/></rect>
-  <text x="972" y="90" class="mono dim" font-size="8" text-anchor="end">59.4%</text>
+  <rect x="673" y="93" width="175.2" height="9" fill="#3DFF5A" fill-opacity="1.00">
+    <animate attributeName="width" values="0;0;175.2" keyTimes="0;0.250;1" dur="1.6s" fill="freeze"/></rect>
+  <text x="972" y="90" class="mono dim" font-size="8" text-anchor="end">59.1%</text>
   <text x="560" y="125" class="mono amb" font-size="10">Python</text>
   <rect x="672" y="116" width="300" height="11" fill="none" stroke="#6B3A0A"/>
-  <rect x="673" y="117" width="112.8" height="9" fill="#FF9A1F" fill-opacity="0.85">
-    <animate attributeName="width" values="0;0;112.8" keyTimes="0;0.333;1" dur="1.8s" fill="freeze"/></rect>
-  <text x="972" y="114" class="mono dim" font-size="8" text-anchor="end">38.3%</text>
+  <rect x="673" y="117" width="113.8" height="9" fill="#FF9A1F" fill-opacity="0.85">
+    <animate attributeName="width" values="0;0;113.8" keyTimes="0;0.333;1" dur="1.8s" fill="freeze"/></rect>
+  <text x="972" y="114" class="mono dim" font-size="8" text-anchor="end">38.6%</text>
   <text x="560" y="149" class="mono amb" font-size="10">TypeScript</text>
   <rect x="672" y="140" width="300" height="11" fill="none" stroke="#6B3A0A"/>
   <rect x="673" y="141" width="4.2" height="9" fill="#FF9A1F" fill-opacity="0.70">
@@ -69,7 +69,7 @@
     <animate attributeName="width" values="0;0;0.0" keyTimes="0;0.455;1" dur="2.2s" fill="freeze"/></rect>
   <text x="972" y="162" class="mono dim" font-size="8" text-anchor="end">0.3%</text>
   <line x1="22" y1="172" x2="530" y2="172" stroke="#6B3A0A"/>
-  <text x="22" y="192" class="mono dim" font-size="10">LAST SYNC</text><text x="100" y="192" class="mono amb" font-size="10">2026-12-19 12:28 UTC</text>
+  <text x="22" y="192" class="mono dim" font-size="10">LAST SYNC</text><text x="100" y="192" class="mono amb" font-size="10">2026-12-20 12:34 UTC</text>
   <text x="22" y="210" class="mono dim" font-size="10">PILOT SINCE</text><text x="100" y="210" class="mono amb" font-size="10">2023-11-16</text>
   <text x="22" y="228" class="jp grn" font-size="11">正常</text><text x="52" y="228" class="mono grn" font-size="10">HARMONICS NORMAL</text>
   <rect x="0" y="-60" width="1000" height="60" fill="url(#sweep)"><animate attributeName="y" values="-60;250" dur="5s" repeatCount="indefinite"/></rect>
